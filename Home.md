@@ -63,8 +63,11 @@ Now, build a BLAST database:
 ```{!}
 makeblastdb -in bin40.fasta -dbtype nucl -out Gdb -max_file_sz 100000000 -parse_seqids
 ```
--That was fast!
-
+-That was fast!<br />
+Lets have a look at the output: <br />
+```{!}
+ls
+```
 Note that the "database" is split into different files that all start with "Gdb".
 
 Next, we can execute the BLAST command... 
