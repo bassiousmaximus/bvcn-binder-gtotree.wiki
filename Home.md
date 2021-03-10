@@ -81,12 +81,21 @@ Also, this is you most complex command thus far. What do you think the options m
 ```{!}
 tblastx -query recA.fasta -db Gdb -evalue 1e-60 -max_target_seqs 50 -outfmt "6 qseqid sseqid qlen length pident evalue bitscore qstart qend sstart send" -out GBlast_RecA.txt
 ```
+The output is stored here: GBlast_RecA.txt <br />
+
+Let's have a look:
+```{!}
+less GBlast_RecA.txt
+```
+
 To interpret the output, we have to recall this: <br />
 
 qseqid sseqid qlen length **pident** **evalue** bitscore qstart qend sstart send<br />
 
 which matches to this:
 MG194538.1 gb|MPMQ01000015.1| 618 206 **76.214 1.98e-96** 346 1 618 24238 2362<br />
+
+**Final interpretation**: A RecA homologue is present in this genome!
 
 
 ```{!}
