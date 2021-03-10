@@ -64,13 +64,14 @@ Now, build a BLAST database:
 makeblastdb -in bin40.fasta -dbtype nucl -out Gdb -max_file_sz 100000000 -parse_seqids
 ```
 -That was fast!<br />
-Lets have a look at the output: <br />
+Let's have a look at the output: <br />
 ```{!}
 ls
 ```
 Note that the "database" is split into different files that all start with "Gdb".
 
-Next, we can execute the BLAST command... 
+Next, we can finally execute the BLAST command (which blast algorithm and why?)... 
+Also, this is you most complex command thus far. What do you think the options mean?
 
 ```{!}
 tblastx -query recA.fasta -db Gdb -evalue 1e-60 -max_target_seqs 50 -outfmt "6 qseqid sseqid qlen length pident evalue bitscore qstart qend sstart send" -out GBlast_RecA.txt
