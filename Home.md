@@ -186,3 +186,21 @@ v) Gold mine for very specific hypothesis generation and testing. <br />
 </pre>
 </details>
 
+## 1. BLAST: The most universal tool in bioinformatics
+
+
+<details>
+<summary> Command line BLAST! </summary>
+<br>
+Explore the contents of the BLAST directory. 
+<br><br>
+
+to enter the directory, type the following command.
+```{!, cache=TRUE}
+ls
+cd BLAST
+ls
+```
+</pre>
+</details>
+
