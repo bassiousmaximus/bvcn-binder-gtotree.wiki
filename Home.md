@@ -87,6 +87,7 @@ Let's have a look:
 ```{!}
 less GBlast_RecA.txt
 ```
+Note: pressing lowecase "q" will get you out of view mode.
 
 To interpret the output, we have to recall this: <br />
 
@@ -95,22 +96,40 @@ qseqid sseqid qlen length **pident** **evalue** bitscore qstart qend sstart send
 which matches to this:
 MG194538.1 gb|MPMQ01000015.1| 618 206 **76.214 1.98e-96** 346 1 618 24238 2362<br />
 
-**Final interpretation**: A RecA homologue is present in this genome!
+**Final interpretation**: A RecA homologue is present in this genome!<br />
 
 
-```{!}
-clear --help
-```
-...huh...
+# Using BLAST to find a gene within a Metagenome <br />
 
-and clear again:
+Let's go back to the home directory with:
 
 ```{!}
-clear
+cd 
+```
+Look around [ie: "list" (ls) the contents]:
+```{!}
+ls
+```
+Now, navigate into the **Metagenome** directory to whthin the BLAST directory as before: <br />
+
+Can be done in one step: 
+
+```{!}
+cd BLAST/Metagenome/
+```
+
+or two steps:
+
+```{!}
+cd BLAST
+cd Metagenome
 ```
 
 
-Take home here: <strong>Any command in a Unix system will work like this...</strong>. The more familiarized that you get with the "command argument" format, the easier time you'll have navigating through directories and executing Unix programs through the shell!
+You should see two files here: "bin40.fasta", a genome of a Gamma-proteobacterium that is a marine Sponge symbiont, and "recA.fasta" which we copied over in the last step! <br />
+
+Now, build a BLAST database:
+
 
 
 </pre>
