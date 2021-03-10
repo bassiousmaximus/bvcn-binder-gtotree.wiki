@@ -186,11 +186,11 @@ v) Gold mine for very specific hypothesis generation and testing. <br />
 </pre>
 </details>
 
-## 1. BLAST: The most universal tool in bioinformatics
+## 1. Phylogenomics: Exploring evolutionary relationships of organisms!
 
 
 <details>
-<summary> Command line BLAST! </summary>
+<summary> Let's start your first phylogenomic tree! </summary>
 <br>
 Explore the contents of the BLAST directory. 
 <br><br>
