@@ -33,6 +33,7 @@ to enter the directory, type the following command.
 ```{!, cache=TRUE}
 ls
 cd BLAST
+ls
 ```
 
 In this directory you will see two other directories titled "Genome" and "Metagenome" and a single document containing a recA nucleic acid sequence. <br />
