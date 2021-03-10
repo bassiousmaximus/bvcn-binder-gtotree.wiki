@@ -48,7 +48,7 @@ So, lets place a copy of this file (recA.fasta) into each one of those directori
 cp recA.fasta Genome
 cp recA.fasta Metagenome
 ```
-Now, navigate into the Genome directory: 
+Now, navigate into the *Genome* directory: 
 
 ```{!}
 cd Genome
@@ -61,13 +61,12 @@ makeblastdb -in bin40.fasta -dbtype nucl -out Gdb -max_file_sz 100000000 -parse_
 ```
 -That was fast!
 
-... Quite an extensive list!... scroll up and down... don't shy...
+Note that the "database" is split into different files that all start with "Gdb".
 
-
-To clear your screen simply type: 
+Next, we can execute the BLAST command... 
 
 ```{!}
-clear
+tblastx -query recA.fasta -db Gdb -evalue 1e-60 -max_target_seqs 50 -outfmt "6 qseqid sseqid qlen length pident evalue bitscore qstart qend sstart send" -out GBlast_RecA.txt
 ```
 
 and, of course, just out of curiosity, try: 
