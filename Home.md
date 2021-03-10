@@ -1,18 +1,27 @@
+# Welcome back to the GCBS 5086 Wikipage
+
+## Business for today *March 11th, 2021*
+i) Command line BLAST
+ii) Phylogenomics
+iii) Comparative genomics
+
+All questions regarding this work can be directed to:  
+
 **Gustavo A. Ramírez**<br />
 email: ramirezg@westernu.edu<br />
 Twitter: @zombiephylotype<br />
 https://orcid.org/0000-0001-8122-4898 <br />
 
 ## Using the command line
-Here we will "demystify" the command line. Getting everyone on board with the proper software and data for a bioinformatics course is one of the most difficult part of teaching it. Fortunately for us, we will run our work using virtual "instances" access through binders. This will safe tons of time that is usually allocated to getting everyone's software (hardware dependent usually) to access and run commands from a terminal screen. The instance places us all individually on a small allocation of computer space/time that we access remotely use as our work space. 
+As before, we will get everyone on board with the proper software and data for today via binder! 
 
 # Binder
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/binder/v2/gh/bassiousmaximus/bvcn-binder-gtotree/master?urlpath=lab)
-Just click the launch/binder icon and enter a fully-functional UNIX working environment! -fyi: it may take a few mins to load... When it does, scroll to the bottom and click on the $_Terminal icon to start a terminal window. This is your work environment :)
+Just click the launch/binder icon and enter a fully-functional UNIX working environment! -fyi: it may take a few mins to load (more things to load today than last class... When it does, scroll to the bottom and click on the $_Terminal icon to start a terminal window. This is your work environment, as before :)
 
 
-## 1. Your first terminal command!
+## 1. Command line BLAST
 
 
 <details>
