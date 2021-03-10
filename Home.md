@@ -37,6 +37,7 @@ ls
 ```
 
 In this directory you will see two other directories titled "Genome" and "Metagenome" and a single document containing a recA nucleic acid sequence. <br />
+
 To have a look at the recA.fasta file try this:
 
 ```{!}
