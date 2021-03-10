@@ -125,11 +125,21 @@ cd BLAST
 cd Metagenome
 ```
 
+List the contents:
+```{!}
+ls
+```
+You should see two files here: "ChickenGutMG.fasta", sequences for all the DNA collected from chicken ceca, and "recA.fasta" which we copied over earlier! <br />
 
-You should see two files here: "bin40.fasta", a genome of a Gamma-proteobacterium that is a marine Sponge symbiont, and "recA.fasta" which we copied over in the last step! <br />
+Now, build a BLAST database, as before:<br />
 
-Now, build a BLAST database:
+Note: Keep in mind what changes below (input file name & your library's prefix):
 
+```{!}
+makeblastdb -in ChickenGutMG.fasta -dbtype nucl -out MGdb -max_file_sz 100000000 -parse_seqids
+```
+
+-That was fast! (It almost always is, else, why use a computer... lol) <br />
 
 
 </pre>
