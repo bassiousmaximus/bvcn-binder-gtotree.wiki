@@ -42,6 +42,7 @@ To have a look at the recA.fasta file try this:
 ```{!}
 less recA.fasta
 ```
+Note: press the lowercase letter "q" on your keyboard to exit the "less" view...
 
 We will look for this gene in the genome and metagenome stored in the other folders!<br />
 So, lets place a copy of this file (recA.fasta) into each one of those directories as follows:
