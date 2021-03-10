@@ -1,9 +1,9 @@
 # Welcome back to the GCBS 5086 Wikipage
 
-## Business for today *March 11th, 2021*
-i) Command line BLAST
-ii) Phylogenomics
-iii) Comparative genomics
+## Business for today *March 11th, 2021*<br />
+i) Command line BLAST<br />
+ii) Phylogenomics<br />
+iii) Comparative genomics<br />
 
 All questions regarding this work can be directed to:  
 
@@ -12,8 +12,7 @@ email: ramirezg@westernu.edu<br />
 Twitter: @zombiephylotype<br />
 https://orcid.org/0000-0001-8122-4898 <br />
 
-## Using the command line
-As before, we will get everyone on board with the proper software and data for today via binder! 
+As before, we will get everyone on board with the proper software and data for today via binder! <br />
 
 # Binder
 
