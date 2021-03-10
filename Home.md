@@ -48,7 +48,7 @@ So, lets place a copy of this file (recA.fasta) into each one of those directori
 cp recA.fasta Genome
 cp recA.fasta Metagenome
 ```
-Now, navigate into the *Genome* directory: 
+Now, navigate into the **Genome** directory: 
 
 ```{!}
 cd Genome
