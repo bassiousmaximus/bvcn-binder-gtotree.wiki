@@ -31,6 +31,7 @@ Explore the contents of the BLAST directory.
 
 to enter the directory, type the following command.
 ```{!, cache=TRUE}
+ls
 cd BLAST
 ```
 
