@@ -83,10 +83,10 @@ tblastx -query recA.fasta -db Gdb -evalue 1e-60 -max_target_seqs 50 -outfmt "6 q
 ```
 To interpret the output, we have to recall this: <br />
 
-qseqid sseqid qlen **length** **pident** **evalue*** bitscore qstart qend sstart send<br />
+qseqid sseqid qlen length **pident** **evalue** bitscore qstart qend sstart send<br />
 
 which matches to this:
-MG194538.1      gb|MPMQ01000015.1|      618     206     76.214  1.98e-96        346     1       618     24238   2362<br />
+MG194538.1 gb|MPMQ01000015.1| 618 206 **76.214 1.98e-96** 346 1 618 24238 2362<br />
 
 
 ```{!}
