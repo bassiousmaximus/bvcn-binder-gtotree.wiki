@@ -59,26 +59,35 @@ Now, navigate into the **Genome** directory to BLAST the recA gene against a com
 cd Genome
 ```
 You should see two files here: "bin40.fasta", a genome of a Gamma-proteobacterium that is a marine Sponge symbiont, and "recA.fasta" which we copied over in the last step! <br />
+
 Now, build a BLAST database:
 
 ```{!}
 makeblastdb -in bin40.fasta -dbtype nucl -out Gdb -max_file_sz 100000000 -parse_seqids
 ```
 -That was fast!<br />
+
 Let's have a look at the output: <br />
 ```{!}
 ls
 ```
-Note that the "database" is split into different files that all start with "Gdb".
+Note that the "database" is split into different files that all start with "Gdb."
 
-Next, we can finally execute the BLAST command (which blast algorithm and why?)... 
+Next, we can finally execute the BLAST command! <br />
+(which blast algorithm and why?)... <br />
+
 Also, this is you most complex command thus far. What do you think the options mean?
 
 ```{!}
 tblastx -query recA.fasta -db Gdb -evalue 1e-60 -max_target_seqs 50 -outfmt "6 qseqid sseqid qlen length pident evalue bitscore qstart qend sstart send" -out GBlast_RecA.txt
 ```
+To interpret the output, we have to recall this: <br />
 
-and, of course, just out of curiosity, try: 
+qseqid sseqid qlen **length** **pident** **evalue*** bitscore qstart qend sstart send<br />
+
+which matches to this:
+MG194538.1      gb|MPMQ01000015.1|      618     206     76.214  1.98e-96        346     1       618     24238   2362<br />
+
 
 ```{!}
 clear --help
