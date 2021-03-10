@@ -133,13 +133,42 @@ You should see two files here: "ChickenGutMG.fasta", sequences for all the DNA c
 
 Now, build a BLAST database, as before:<br />
 
-Note: Keep in mind what changes below (input file name & your library's prefix):
+Note: Keep in mind what changes below (input file name & your db's prefix):
 
 ```{!}
 makeblastdb -in ChickenGutMG.fasta -dbtype nucl -out MGdb -max_file_sz 100000000 -parse_seqids
 ```
 
 -That was fast! (It almost always is, else, why use a computer... lol) <br />
+
+Please note we that, for human-reader purposes, we changed the db's to MGdb for "MetaGenome". <br />
+
+have a look:
+```{!}
+ls
+```
+
+Moving on to the alignment(s):<br />
+
+Take a second to understand what's changed this time around...
+
+```{!}
+tblastx -query recA.fasta -db MGdb -evalue 1e-60 -max_target_seqs 50 -outfmt "6 qseqid sseqid qlen length pident evalue bitscore qstart qend sstart send" -out MGBlast_RecA.txt
+```
+Cool! - do we see an output file?:
+
+```{!}
+ls
+```
+There it is!<br />
+
+Let's have a inside look:
+
+```{!}
+less MGBlast_RecA.txt
+```
+
+
 
 
 </pre>
