@@ -175,11 +175,12 @@ Given that we are working with a metagenome, does this result make sense?<br />
 **Final interpretation**: A RecA homologues are present in this metagenome!<br />
 
 # Takehome points: <br />
-i) Blast is easy to use in a command line format!
-ii) Just make a db and execute the command. 
-iii) Today we only BLASTed a single gene but this can also be done with a library of genes. 
-iv) Your custom db can be anything you want.
-v) Gold mine for very specific hypothesis generation and testing. 
+i) Blast is easy to use in a command line format!<br />
+ii) Just make a db and execute the command. <br />
+iii) Today we only BLASTed a single gene but this can also be done with a library of genes. <br />
+iv) Your custom db can be anything you want.<br />
+v) Gold mine for very specific hypothesis generation and testing. <br />
+
 
 
 </pre>
