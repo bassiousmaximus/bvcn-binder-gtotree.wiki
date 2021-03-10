@@ -26,33 +26,41 @@ Just click the launch/binder icon and enter a fully-functional UNIX working envi
 <details>
 <summary> Command line BLAST! </summary>
 <br>
-This command <strong>lists files and folders</strong> at the location where it is executed. 
+Explore the contents of the BLAST directory. 
 <br><br>
 
-copy and paste (or type) the command below into your terminal screen. press enter.
+to enter the directory, type the following command.
 ```{!, cache=TRUE}
-ls
+cd BLAST
 ```
 
-Unix core commands can do much more.  They can be ran with "arguments" in the following way: command argument.
-
-Try this:
+In this directory you will see two other directories titled "Genome" and "Metagenome" and a single document containing a recA nucleic acid sequence. <br />
+To have a look at the recA.fasta file try this:
 
 ```{!}
-ls -l
+less recA.fasta
 ```
-Your files are listed in alphabetical order...
 
-Here: 
-```{!}
-ls -lS
-```
-your files are sorted by size!
+We will look for this gene in the genome and metagenome stored in the other folders!<br />
+So, lets place a copy of this file (recA.fasta) into each one of those directories as follows:
 
-for a full description of the possible arguments used with the core command "ls" try the following:
 ```{!}
-ls --help
+cp recA.fasta Genome
+cp recA.fasta Metagenome
 ```
+Now, navigate into the Genome directory: 
+
+```{!}
+cd Genome
+```
+You should see two files here: "bin40.fasta", a genome of a Gamma-proteobacteria that is a marine Sponge symbiont, and "recA.fasta" which we copied over in the last step! <br />
+Now, build a BLAST database:
+
+```{!}
+makeblastdb -in bin40.fasta -dbtype nucl -out Gdb -max_file_sz 100000000 -parse_seqids
+```
+-That was fast!
+
 ... Quite an extensive list!... scroll up and down... don't shy...
 
 
