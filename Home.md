@@ -277,7 +277,7 @@ Here is the command to finally generate a phylogenomic tree of all the genomes i
 ```{!, cache=TRUE}
 GToTree -f fasta_names.txt -H Bacteria -o PhyloGenTree
 ```
-Watch it run! :)
+Watch it run! 😃 💻 !
 
 
 
