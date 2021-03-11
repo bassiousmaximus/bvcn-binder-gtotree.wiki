@@ -86,6 +86,7 @@ The output is stored here: GBlast_RecA.txt <br />
 
 Let's have a look:
 ```{!}
+ls
 less GBlast_RecA.txt
 ```
 Note: pressing lowecase "q" will get you out of view mode.
