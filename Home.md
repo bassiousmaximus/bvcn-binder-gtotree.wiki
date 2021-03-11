@@ -204,19 +204,17 @@ v) Gold mine for very specific hypothesis generation and testing. <br />
 <details>
 <summary> Let's start your first phylogenomic tree! </summary>
 <br>
-Check if your binder instance is still responsive.<br />
-If it is, great! <br />
-If not, start a new one now by scrolling up and clicking on the Binder icon.<br />
+Please check if your binder instance is still responsive.<br />
+-If it is: great! <br />
+-If not: start a new one now by scrolling up and clicking on the Binder icon.<br />
 
-
-<br><br>
-
-Whether you re-starting binder or not, lets got to our home directory with the following command:
+Whether you re-starting binder or not, let's got to our home directory with the following command:
 
 ```{!, cache=TRUE}
 cd
 ```
 List the files here and you will see a folder titled "Phylogenomics". <br />
+
 Let's "change directories" (cd) into as follows and then lists its contents:
 
 ```{!, cache=TRUE}
@@ -225,9 +223,30 @@ ls
 ```
 Here, you'll find two directories titled: "Known_Genomes" and "Unknowns_Genomes" <br />
 
-Note: Here, known or unknown refers to the taxonomic affiliation of each genome with in each library.<br />
+Note: "Known" or "unknown" refers to the taxonomic affiliation of each genome within each library.<br />
 
 # Constructing a phylogenomic tree comprised of genomes with known taxonomic assignments <br />
+
+Let's move into the Known_Genomes directory and list contents:
+
+```{!, cache=TRUE}
+cd Known_Genomes
+ls
+```
+Each file with a with a .fasta "extension" (last part of its name) is a metagenome amplified genome (random assortment from Sponge and Chicken Gut microbiomes). <br />
+
+The files ending with .txt extension are just a list of all the names of all the genomes in this directory and all the genomes of this directory + 1 unknown (we will transfer that genome in later....).  <br />
+
+Check for yourself!:
+```{!, cache=TRUE}
+less fasta_names.txt
+```
+Exit view mode with "q".<br />
+
+```{!, cache=TRUE}
+less fasta_names2.txt
+```
+Exit view mode with "q".<br />
 
 
 
