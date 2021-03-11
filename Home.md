@@ -202,7 +202,7 @@ i) Blast is easy to use in a command line format!<br />
 ii) Just make a db and execute the command. <br />
 iii) Today we only BLASTed a single gene but this can also be done with a library of genes. This is particularly useful when the query sequences are gene markers for known functions/metabolism (eg: methanogenesis, photosynthesis, antimicrobial resistance, etc.)! <br />
 iv) Your custom db can be anything you want.<br />
-v) Gold mine for very specific hypothesis generation and testing. <br />
+v) Gold mine for very specific hypothesis generation and testing, as we'll further discuss briefly. <br />
 
 
 
