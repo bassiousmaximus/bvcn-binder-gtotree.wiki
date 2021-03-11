@@ -344,6 +344,31 @@ GToTree -f fasta_names2.txt -H Bacteria -o PhyloGenTree_Unknown5
 ```
 Watch it run AGAIN (~7 mins) 😃 💻 ! (doesn't get old to me lol).  <br />
 
+Done?<br />
+
+As before, if we list items in the directory, we should see a new directory storing our GToTree results. <br />
+```{!, cache=TRUE}
+ls
+```
+
+Change directory to "PhyloGenTree_Unknown5" and list items there:
+
+```{!, cache=TRUE}
+cd PhyloGenTree
+ls
+```
+This is our phylogenomic tree: PhyloGenTree_Unknown5.tre <br />
+
+Now: Follow the same steps as above: <br />
+i) download PhyloGenTree_Unknown5.tre from the binder to your computer. <br />
+ii) go to this website: https://itol.embl.de/upload.cgi <br />
+iii) upload your PhyloGenTree_Unknown5.tre<br />
+iv) play with the options on the GUI.<br />
+v) export!<br />
+
+
+**What is the phylogenetic relationship of our chosen unknown to the other genomes/clades in the tree?**
+
 
 
 
