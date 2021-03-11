@@ -204,7 +204,11 @@ v) Gold mine for very specific hypothesis generation and testing. <br />
 <details>
 <summary> Let's start your first phylogenomic tree! </summary>
 <br>
-Explore the contents of the BLAST directory. 
+Check if your binder instance is still responsive.<br />
+If it is, great! <br />
+If not, start a new one now by scrolling up and clicking on the Binder icon.<br />
+
+
 <br><br>
 
 to enter the directory, type the following command.
