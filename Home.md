@@ -368,6 +368,12 @@ v) export!<br />
 
 
 **What is the phylogenetic relationship of our chosen unknown to the other genomes/clades in the tree?**
+-As you can see our Unknown is a member of the Chloriflexi, yet another microbial marine sponge 🦠 🌊 🧽 MAG. 
+
+# In sum <br />
+Today you learned the basics behind command line BLAST (making a db and BLASTing a query against it) and you learned how to use phylogenomic treeing software (GToTree) to ask a meaningful biological question (what is the phylogenomic related of an unknown MAG to other genomes with known taxonomy). <br />
+
+These are useful tools that allow us to answer simple yet important questions about i) microorganisms and their evolutionary relationships to each other (phylogenomics), ii) gene (... and depending on the gene: function/metabolism) presence or absence in an organism or organisms (genomes) or in a particular environment (metagenomes), and many possible iterations of these simple yet powerful core concepts in biology. 
 
 
 
