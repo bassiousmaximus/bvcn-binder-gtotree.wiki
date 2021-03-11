@@ -378,7 +378,9 @@ These are useful tools that allow us to answer simple yet important questions ab
 
 ** This will be it for today... For the rest our class time, let's talk about potential project ideas given the concepts/tools you've been exposed to so far! Many more new tools coming!<br />
 
-Next class: We will use **machine learning** approaches to look for viruses in medical and environmental metagenomes: Stay tuned!
+Sneak peak:
+Next class: We will use **machine learning** (AI) approaches to look for viruses in medical and environmental metagenomes: Stay tuned!<br />
+Nerd Mode 1000: Activated! 🤓 💻 🧬 🧪 🦠 !!!
 
 
 
