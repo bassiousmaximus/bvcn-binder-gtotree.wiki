@@ -57,6 +57,7 @@ Now, navigate into the **Genome** directory to BLAST the recA gene against a com
 
 ```{!}
 cd Genome
+ls
 ```
 You should see two files here: "bin40.fasta", a genome of a Gamma-proteobacterium that is a marine Sponge symbiont, and "recA.fasta" which we copied over in the last step! <br />
 
