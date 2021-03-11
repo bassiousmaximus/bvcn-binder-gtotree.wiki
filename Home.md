@@ -248,6 +248,34 @@ less fasta_names2.txt
 ```
 Exit view mode with "q".<br />
 
+These text files listing the names of the genome files are required by GToTree...<br />
+
+Let's make sure GToTree is running well here by having a look at it's help page: 
+
+```{!, cache=TRUE}
+GToTree -h
+```
+Note: GToTree can do way more than what we will make it do here!<br />
+Read all GToTree details in its official release publication here: https://academic.oup.com/bioinformatics/article/35/20/4162/5378708 <br />
+
+This shows us that, basically, there are "required" and "mandatory" inputs to run GToTree.<br />
+i) You must give GToTree the names of files with genome sequences or access numbers to genome sequences in a database.
+ii) You must give GToTree a set of targets (in the form of HMM or hidden Markov models): these can be taxonomically specific: Actinobacteria, Gammaproteobacteria; broad: Bacteria, Archaea, or as broad as possible: Universal. <br />
+
+Let's have a look at these "HMMs" to see what I mean:
+
+```{!, cache=TRUE}
+gtt-hmms
+```
+
+Thus, for this second mandatory input, we will use "Bacteria.hmm". <br />
+
+Now, there are many optional inputs. We will use a single one "-o " which lets our output (results) be stored in a new directory that we get to name. 
+
+We will use a simplified command to generate a phylogenomic tree of all the genomes in this directory: <br />
+GToTree will need the following
+
+
 
 
 
