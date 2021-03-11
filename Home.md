@@ -301,18 +301,40 @@ Under "Tree file:", click "Choose File". Navigate to where the PhyloGenTree.tre 
 
 Select the PhyloGenTree.tre file, once back on the upload page, select "Upload". <br />
 
-Modify the tree aesthetics to your needs/liking! <br />
+Modify the tree aesthetics to your needs/liking!: Here we may want to color the branches as a function of taxonomic clade <br />
 When ready, go to the "Export" tab, select your file format (SGV, pdf, etc), and, FINALLY, click export. <br />
 
-Congrats- you've made a phylogenomic tree from scratch! 👍🏽 💻 🧬 !!!!
+Congrats- you've made a phylogenomic tree from scratch! 👍🏽 💻 🧬 !!!! <br />
 
 
+# Placing an unknown genome into our phylogenomic to infer taxonomy of the unknown <br />
 
+Let's move directly from here to the Unknown_Genomes folder and lists its contents: 
 
+```{!, cache=TRUE}
+cd Phylogenomics/Unknowns_Genomes/
+ls
+```
+-if you got lost here, you can also arrive by going to the home directory first, as follows:
 
+```{!, cache=TRUE}
+cd
+cd Phylogenomics/Unknowns_Genomes/
+ls
+```
 
+The following: "Unknown1.fasta  Unknown2.fasta  Unknown3.fasta  Unknown4.fasta  Unknown5.fasta" are all genomes with unknown taxonomic assignments. 
 
+Next, we will copy (cp) one of these to the Known_Genomes directory from here as follows:
 
+```{!, cache=TRUE}
+cp Unknown5.fasta ~/Phylogenomics/Known_Genomes/ 
+```
+
+Let's change directories back to "Known_Genomes" and confirm that we have a copy of Unknown5.fasta there!
+```{!, cache=TRUE}
+cd ~/Phylogenomics/Known_Genomes/
+```
 
 
 
