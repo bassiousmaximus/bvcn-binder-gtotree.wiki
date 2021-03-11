@@ -131,7 +131,7 @@ List the contents:
 ```{!}
 ls
 ```
-You should see two files here: "ChickenGutMG.fasta", sequences for all the DNA collected from chicken ceca, and "recA.fasta" which we copied over earlier! <br />
+You should see two files here: "ChickenGutMG.fasta", sequences for all the DNA collected from chicken ceca, and "recA.fasta" which we copied over earlier! :chicken: <br />
 
 Now, build a BLAST database, as before:<br />
 
@@ -278,7 +278,7 @@ Here is the command to finally generate a phylogenomic tree of all the genomes i
 GToTree -f fasta_names.txt -H Bacteria -o PhyloGenTree
 ```
 Watch it run! :)
-`r emo::ji("smile")`
+
 
 
 
