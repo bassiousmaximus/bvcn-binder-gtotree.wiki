@@ -277,7 +277,40 @@ Here is the command to finally generate a phylogenomic tree of all the genomes i
 ```{!, cache=TRUE}
 GToTree -f fasta_names.txt -H Bacteria -o PhyloGenTree
 ```
-Watch it run! 😃 💻 !
+Watch it run (~7 mins) 😃 💻 ! <br />
+
+Done?<br />
+
+If we list items in the directory, we should see a new directory storing our GToTree results. <br />
+```{!, cache=TRUE}
+ls
+```
+
+Change directory to "PhyloGenTree" and list items there:
+
+```{!, cache=TRUE}
+cd PhyloGenTree
+ls
+```
+This is our phylogenomic tree: PhyloGenTree.tre <br />
+
+Next, click on the folder icon in the left panel of the binder screen and nagivate to the Phylogenomics/Known_Genomes/PhyloGenTree directory. There you will find our tree file: PhyloGenTree.tre. Right click on it and select download to an easily accessible place in your computer (eg: Desktop). <br />
+
+Now copy and paste the following link to your browser: https://itol.embl.de/upload.cgi<br />
+Under "Tree file:", click "Choose File". Navigate to where the PhyloGenTree.tre file was downloaded in your computer (eg: the Desktop in my case). <br />
+
+Select the PhyloGenTree.tre file, once back on the upload page, select "Upload". <br />
+
+Modify the tree aesthetics to your needs/liking! <br />
+When ready, go to the "Export" tab, select your file format (SGV, pdf, etc), and, FINALLY, click export. <br />
+
+Congrats- you've made a phylogenomic tree from scratch! 👍🏽 💻 🧬 !!!!
+
+
+
+
+
+
 
 
 
