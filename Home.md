@@ -181,6 +181,17 @@ Clear your screen if you haven't already...
 ```{!}
 clear
 ```
+And... remember, all of your activity during the session is stored and may be accessed as follows:
+
+
+```{!}
+history
+```
+and cleared again...
+
+```{!}
+clear
+```
 
 **Final interpretation**: A RecA homologues are present in this metagenome!<br />
 
