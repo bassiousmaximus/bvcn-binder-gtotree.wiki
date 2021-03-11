@@ -335,10 +335,14 @@ Let's change directories back to "Known_Genomes" and confirm that we have a copy
 ```{!, cache=TRUE}
 cd ~/Phylogenomics/Known_Genomes/
 ```
+There it is! - We are ready to re-run GToTree. This time we give it "fasta_names2.txt", which also includes Unknown5.fasta) as the required list of genomes we want treed. The other required option will remain the same "-H Bacteria". Why?. Lastly, we will have GToTree direct our output (results) to another new folder in this directory that we'll call "PhyloGenTree_Unknown5"<br />
 
+Here it goes!: <br />
 
-
-
+```{!, cache=TRUE}
+GToTree -f fasta_names2.txt -H Bacteria -o PhyloGenTree_Unknown5
+```
+Watch it run AGAIN (~7 mins) 😃 💻 ! (doesn't get old to me lol).  <br />
 
 
 
