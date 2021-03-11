@@ -112,7 +112,7 @@ Look around [ie: "list" (ls) the contents]:
 ```{!}
 ls
 ```
-Now, navigate into the **Metagenome** directory to whthin the BLAST directory as before: <br />
+Now, navigate into the **Metagenome** directory to within the BLAST directory as before: <br />
 
 Can be done in one step: 
 
@@ -211,12 +211,35 @@ If not, start a new one now by scrolling up and clicking on the Binder icon.<br 
 
 <br><br>
 
-to enter the directory, type the following command.
+Whether you re-starting binder or not, lets got to our home directory with the following command:
+
 ```{!, cache=TRUE}
-ls
-cd BLAST
+cd
+```
+List the files here and you will see a folder titled "Phylogenomics". <br />
+Let's "change directories" (cd) into as follows and then lists its contents:
+
+```{!, cache=TRUE}
+cd Phylogenomics/
 ls
 ```
+Here, you'll find two directories titled: "Known_Genomes" and "Unknowns_Genomes" <br />
+
+Note: Here, known or unknown refers to the taxonomic affiliation of each genome with in each library.<br />
+
+# Constructing a phylogenomic tree comprised of genomes with known taxonomic assignments <br />
+
+
+
+
+
+
+
+
+
+
+
+
 </pre>
 </details>
 
