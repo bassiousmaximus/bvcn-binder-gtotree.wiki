@@ -275,8 +275,9 @@ Now, there are many optional inputs. We will use a single one "-o " which lets o
 Here is the command to finally generate a phylogenomic tree of all the genomes in this directory: <br />
 
 ```{!, cache=TRUE}
-gtt-hmms
+GToTree -f fasta_names.txt -H Bacteria -o PhyloGenTree
 ```
+Watch it run! :)
 
 
 
