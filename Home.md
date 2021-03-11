@@ -323,7 +323,7 @@ Congrats- you've made a phylogenomic tree from scratch! 👍🏽 💻 🧬 !!!! 
 Let's move directly from here to the Unknown_Genomes folder and lists its contents: 
 
 ```{!, cache=TRUE}
-cd Phylogenomics/Unknowns_Genomes/
+cd /home/jovyan/Phylogenomics
 ls
 ```
 -if you got lost here, you can also arrive by going to the home directory first, as follows:
