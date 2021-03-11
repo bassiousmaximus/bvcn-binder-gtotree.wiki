@@ -174,7 +174,17 @@ How many homologues do we have significant alignments against?<br />
 
 Given that we are working with a metagenome, does this result make sense?<br />
 
+Note: press "q" to exit view mode. <br />
+
+Clear your screen if you haven't already...
+
+```{!}
+clear
+```
+
 **Final interpretation**: A RecA homologues are present in this metagenome!<br />
+
+
 
 # Takehome points: <br />
 i) Blast is easy to use in a command line format!<br />
