@@ -1,4 +1,4 @@
-# Welcome back to the GCBS 5086 Wikipage
+# Welcome back to the MICR3900 Bioinformatics Wikipage!
 
 ## Business for today *March 11th, 2021*<br />
 i) Command line BLAST<br />
