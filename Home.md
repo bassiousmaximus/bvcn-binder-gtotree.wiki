@@ -1,5 +1,8 @@
-#California State University, Los Angeles Applied and Environmental
+#California State University, Los Angeles 
+
+Applied and Environmental
 Microbiology MICR3900 Lab
+
 Spring 2023, Drs. Ramírez and Xu
 
 #Welcome back to the MICR3900 Bioinformatics Wikipage!
