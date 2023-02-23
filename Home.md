@@ -1,6 +1,10 @@
-# Welcome back to the MICR3900 Bioinformatics Wikipage!
+#California State University, Los Angeles
+#Applied and Environmental Microbiology MICR3900 Lab
+# Spring 2023, Drs. Ramírez and Xu
 
-## Business for today *March 11th, 2021*<br />
+#Welcome back to the MICR3900 Bioinformatics Wikipage!
+
+## Business for today *April 24th and 26th, 2023*<br />
 i) Command line BLAST<br />
 ii) Phylogenomics<br />
 iii) Comparative genomics<br />
