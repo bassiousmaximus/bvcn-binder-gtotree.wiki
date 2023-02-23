@@ -1,11 +1,9 @@
-#California State University, Los Angeles 
+## California State University, Los Angeles <br />
+Department of Biological Sciences <br />
+Applied and Environmental Microbiology MICR3900-02,03 <br />
+Spring 2023, Professors Ramírez and Xu <br />
 
-Applied and Environmental
-Microbiology MICR3900 Lab
-
-Spring 2023, Drs. Ramírez and Xu
-
-#Welcome back to the MICR3900 Bioinformatics Wikipage!
+##Welcome to the **MICR3900 Bioinformatics Wikipage**!
 
 ## Business for today *April 24th and 26th, 2023*<br />
 i) Command line BLAST<br />
@@ -14,8 +12,8 @@ iii) Comparative genomics<br />
 
 All questions regarding this work can be directed to:  
 
-**Gustavo A. Ramírez**<br />
-email: ramirezg@westernu.edu<br />
+**Professor Gustavo A. Ramírez**<br />
+email: gramir157@calstatela.edu<br />
 Twitter: @zombiephylotype<br />
 https://orcid.org/0000-0001-8122-4898 <br />
 
