@@ -12,12 +12,13 @@ iii) Comparative genomics<br />
 
 All questions regarding this work can be directed to:  
 
-**Professor Gustavo A. Ramírez**<br />
+**Prof. Gustavo A. Ramírez**<br />
 email: gramir157@calstatela.edu<br />
 Twitter: @zombiephylotype<br />
 https://orcid.org/0000-0001-8122-4898 <br />
 
-As before, we will get everyone on board with the proper software and data for today via binder! <br />
+Brief intro: <br />
+Today we will learn how to perform command-line BLAST and generate phylogenomic trees. <br />
 
 # Binder
 
