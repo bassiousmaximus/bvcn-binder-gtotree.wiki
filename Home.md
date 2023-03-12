@@ -55,6 +55,47 @@ To list our directory contents we type:
 ls
 ```
 
+The next order of business will be to navigate into a directory in the environment <br />
+Lets move into the For3900Binder directory with the change directory (cd) command as follows:
+
+```{!}
+cd For3900Binder
+```
+
+You may see your address change here <br />
+List the contents of this directory as before:
+
+```{!}
+ls
+```
+To move back up to the directory we came from (our home directory) execute the following:
+
+```{!}
+cd ..
+```
+Now you are back where we started :)
+
+Next we will attempt to read a file containing called Alpha_bin65.fasta representing a genome of an Alphaproteobacteria assembled from a metagenome of marine sponges. This file is in a folder called "Known_Genomes" which is itself in a folder called "Phylogenomics"<br />
+
+listing the contents of our current location (home directory) we can see the directory called "Phylogenomics":
+
+```{!}
+ls
+```
+
+Moving into that directory is done as follows:
+
+```{!}
+cd Phylogenomics
+```
+Listing the contents of this directory we see the other "Known_Genomes" directory. Let's move into it and list the contents, keeping an eye out for a file called "Alpha_bin65.fasta" as follows:
+
+```{!}
+cd Known_Genomes
+ls
+```
+and there it is!
+
 # Takehome points: <br />
 i) Blast is easy to use in a command line format!<br />
 ii) Just make a db and execute the command. <br />
