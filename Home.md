@@ -110,15 +110,67 @@ If the screen gets messy, which is should, clear the contents of your unix termi
 ```{!}
 clear
 ```
+Take a min to explore the contents of the other genomes using the head command. 
 
+Now, return to your home directory. We can do this directly:
+```{!}
+cd
+```
+or indirectly (step wise):
+```{!}
+cd ..
+cd ..
+```
 
+check that you are home: 
+```{!}
+pwd
+ls
+```
+
+Finally, we will make a new directory and populate it: 
+This command makes a new folder called "myFolder" or whatever you want to call it:
+```{!}
+mkdir MyFolder
+```
+
+Move into the new folder MyFolder and list the contents:
+```{!}
+cd MyFolder
+ls
+```
+
+Unsurprisingly, it is empty! Let's make a new file called "NewFile" as follows:
+```{!}
+touch NewFile
+```
+By listing the contents we can confirm the file has been made:
+```{!}
+ls
+```
+Now, let's delete this new file using the remove (rm) as follows"
+```{!}
+rm NewFile
+```
+and move out of this directory:
+```{!}
+cd ..
+```
+Finally, we will delete the directory we just created as follows:
+
+and move out of this directory (note that the argument "-r" in between the command and file to be canned:
+```{!}
+rm -r MyFolder
+```
+
+NOW YOU CAN AT THE VERY LEAST MOVE AROUND A UNIX ENVIRONMENT :)<br />
+THERE IS MUCH TO LEARN TO MASTER THIS SKILL BUT ALL YOU NEED TO KNOW TAKE HOME FROM THIS MINI-TUTORIAL IS THE FOLLOWG:
 
 # Takehome points: <br />
-i) Blast is easy to use in a command line format!<br />
-ii) Just make a db and execute the command. <br />
-iii) Today we only BLASTed a single gene but this can also be done with a library of genes. This is particularly useful when the query sequences are gene markers for known functions/metabolism (eg: methanogenesis, photosynthesis, antimicrobial resistance, etc.)! <br />
-iv) Your custom db can be anything you want.<br />
-v) Gold mine for very specific hypothesis generation and testing, as we'll further discuss briefly. <br />
+i) ENTERING A UNIX ENVIRONMENT STARTS YOU OFF IN YOUR HOME DIRECTORY OR FOLDER: use pwd to print your current direcory<br />
+ii) MOVIGN AROUND DIRECTORIES CAN BE DONE WITH THE cd COMMAND. <br />
+iii) THE COMMAND head CAN LET YOU READ FILES <br />
+iv) DIRECTORIES AND FILES CAN BE MADE OR DELETED AS YOU PLEASE <br />
 
 
 </pre>
