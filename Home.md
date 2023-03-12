@@ -3,12 +3,12 @@ Department of Biological Sciences <br />
 Applied and Environmental Microbiology MICR3900-02,03 <br />
 Spring 2023, Professors Ramírez and Xu <br />
 
-##Welcome to the **MICR3900 Bioinformatics Wikipage**!
+Welcome to the **MICR3900 Bioinformatics Wikipage**!
 
 ## Business for today *March 13th and 15th, 2023*<br />
 ## Sub-modules i-iii*<br />
 i) Very brief introduction to Unix<br />
-ii) Important file structure<br />
+ii) Important file structures<br />
 iii) Basic Amplicon Analysis Concepts<br />
 iv) Statistical Analysis<br />
 v) Command line BLAST<br />
