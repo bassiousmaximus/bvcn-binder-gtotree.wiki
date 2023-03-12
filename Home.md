@@ -164,7 +164,8 @@ rm -r MyFolder
 ```
 
 NOW YOU CAN AT THE VERY LEAST NAVIGATE AROUND A UNIX ENVIRONMENT, NOT A BAD START 👏👏👏 :)<br />
-
+Please check out this link for additional beginner UNIX practice/resources:<br />
+https://astrobiomike.github.io/unix/
 
 # Takehome points: <br />
 i) ENTERING A UNIX ENVIRONMENT STARTS YOU OFF IN YOUR HOME DIRECTORY OR FOLDER: use pwd to print your current directory.<br />
@@ -182,23 +183,27 @@ iv) DIRECTORIES AND FILES CAN BE MADE OR DELETED AS YOU PLEASE. <br />
 <details>
 <summary> The fastq/fasta file </summary>
 <br>
-Explore the contents of the BLAST directory. 
+After confirming our 16S rRNA gene amplicons they will be sequenced in an Illumina MiSeq machine: https://www.illumina.com/content/dam/illumina-marketing/documents/products/illumina_sequencing_introduction.pdf<br />
+The sequencing center will give us the data in files called fastq files.
+-What are fastq files? A standard file structure containing 3 key pieces of information over 4 line entrees: <br />
+Field 1 begins with a '@' character and is followed by a sequence identifier and an optional description (like a [FASTA](https://en.wikipedia.org/wiki/FASTA_format) title line).<br />
+Field 2 is the raw sequence letters.<br />
+Field 3 begins with a '+' character and is optionally followed by the same sequence identifier (and any description) again.<br />
+Field 4 encodes the quality values for the sequence in Field 2, and must contain the same number of symbols as letters in the sequence.
 <br><br>
 
-to enter the directory, type the following command.
+From your home directory navigate into the "For3900Binder" directory and list the contents to identify two fastq files (each ending with .fastq)
 ```{!, cache=TRUE}
-ls
-cd BLAST
+cd For3900Binder
 ls
 ```
+These files represent "paired-end" reads of DNA molecules (read bi-directionally). Most importantly, note the name of the sequence, the raw sequence letters, and the "quality scores". <br />
 
-In this directory you will see two other directories titled "Genome" and "Metagenome" and a single document containing a recA nucleic acid sequence. <br />
+Don't forget to clear your screen with "clear" if needed.
 
-To have a look at the recA.fasta file try this:
+- Note that in paired end sequencing, each physical DNA molecule is read from each end. Here, the quality score is use to keep or cull each sequence. If the forward read of a sequence is culled, the reverse, wether its high or low quality, is also culled. Ultimately, the pairs that remain are overlapped to generate contigs.
 
-```{!}
-less recA.fasta
-```
+
 
 # Takehome points: <br />
 i) Blast is easy to use in a command line format!<br />
