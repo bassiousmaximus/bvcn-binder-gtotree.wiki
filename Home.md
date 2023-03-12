@@ -187,6 +187,8 @@ After confirming our 16S rRNA gene amplicons they will be sequenced in an Illumi
 
 The sequencing center will give us the data in files called fastq files.
 -What are fastq files? A standard file structure containing 3 key pieces of information over 4 line entrees: <br />
+<br />
+
 Field 1 begins with a '@' character and is followed by a sequence identifier and an optional description (like a [FASTA](https://en.wikipedia.org/wiki/FASTA_format) title line).<br />
 Field 2 is the raw sequence letters.<br />
 Field 3 begins with a '+' character and is optionally followed by the same sequence identifier (and any description) again.<br />
