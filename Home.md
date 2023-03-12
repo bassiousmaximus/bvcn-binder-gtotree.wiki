@@ -94,7 +94,24 @@ Listing the contents of this directory we see the other "Known_Genomes" director
 cd Known_Genomes
 ls
 ```
-and there it is!
+and there it is! <br />
+
+To have a sneak peak into the contents of the file use the following command, which list, by default, the first 10 lines of the file:
+```{!}
+head Alpha_bin65.fasta
+```
+
+Say, you want to see the first 100 lines of the file? Fine, use the same command with the following modifier:
+```{!}
+head -100 Alpha_bin65.fasta
+```
+
+If the screen gets messy, which is should, clear the contents of your unix terminal screen with: 
+```{!}
+clear
+```
+
+
 
 # Takehome points: <br />
 i) Blast is easy to use in a command line format!<br />
