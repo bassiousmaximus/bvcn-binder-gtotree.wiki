@@ -183,7 +183,8 @@ iv) DIRECTORIES AND FILES CAN BE MADE OR DELETED AS YOU PLEASE. <br />
 <details>
 <summary> The fastq/fasta file </summary>
 <br>
-After confirming our 16S rRNA gene amplicons they will be sequenced in an Illumina MiSeq machine: https://www.illumina.com/content/dam/illumina-marketing/documents/products/illumina_sequencing_introduction.pdf<br />
+After confirming our 16S rRNA gene amplicons they will be sequenced in an Illumina MiSeq machine: https://www.illumina.com/content/dam/illumina-marketing/documents/products/illumina_sequencing_introduction.pdf <br />
+
 The sequencing center will give us the data in files called fastq files.
 -What are fastq files? A standard file structure containing 3 key pieces of information over 4 line entrees: <br />
 Field 1 begins with a '@' character and is followed by a sequence identifier and an optional description (like a [FASTA](https://en.wikipedia.org/wiki/FASTA_format) title line).<br />
