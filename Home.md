@@ -5,12 +5,12 @@ Spring 2023, Professors Ramírez and Xu <br />
 
 ##Welcome to the **MICR3900 Bioinformatics Wikipage**!
 
-## Business for today *March 13th and 15th, 2023*<br />\
+## Business for today *March 13th and 15th, 2023*<br />
 ## Sub-modules i-iii*<br />
-i) Very brief introduction to Unix
-ii) What is a fastq/fasta file
-iii) Basic Amplicon Analysis Cocepts
-iv) Statistical Analysis
+i) Very brief introduction to Unix<br />
+ii) What is a fastq/fasta file<br />
+iii) Basic Amplicon Analysis Cocepts<br />
+iv) Statistical Analysis<br />
 v) Command line BLAST<br />
 vi) Phylogenomics<br />
 vi) Comparative genomics<br />
@@ -31,7 +31,7 @@ Today we will learn how to perform command-line BLAST and generate phylogenomic 
 Just click the launch/binder icon and enter a fully-functional UNIX working environment! -fyi: it may take a few mins to load (more things to load today than last class... When it does, scroll to the bottom and click on the $_Terminal icon to start a terminal window. This is your work environment, as before :)
 
 
-## 1. BLAST: The most universal tool in bioinformatics
+## 4. BLAST: The most universal tool in bioinformatics
 
 
 <details>
@@ -220,7 +220,7 @@ v) Gold mine for very specific hypothesis generation and testing, as we'll furth
 </pre>
 </details>
 
-## 2. Phylogenomics: Exploring evolutionary relationships of organisms
+## 6. Phylogenomics: Exploring evolutionary relationships of organisms
 
 
 <details>
