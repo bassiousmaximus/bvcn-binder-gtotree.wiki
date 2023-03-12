@@ -39,9 +39,9 @@ Just click the launch/binder icon and enter a fully-functional UNIX working envi
 Unix environment basics
 <br><br>
 
-When starting a unix window in a computer, you get "dumped" into a folder (folders are also called "directories" in computer science) that is called your "home directory".
+When starting a unix window in a computer, you get "dumped" into a folder (**folders are also called "directories" in computer science**) that is called your "home directory".
 You can think of your home directory as your "permanent address"; every time you enter the computer, this will be where you start. <br>
-Any file you want to find in a unix environment also has an "path" or "address". Let's explore:
+Any file you want to find in a unix environment also has an "**path**" or "**full address**". Let's explore:
 To print your "home directory" or starting address in the computer simply try the Print Working Directory (pwd)command as follows:
 ```{!, cache=TRUE}
 pwd
