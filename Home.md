@@ -5,10 +5,15 @@ Spring 2023, Professors Ramírez and Xu <br />
 
 ##Welcome to the **MICR3900 Bioinformatics Wikipage**!
 
-## Business for today *April 24th and 26th, 2023*<br />
-i) Command line BLAST<br />
-ii) Phylogenomics<br />
-iii) Comparative genomics<br />
+## Business for today *March 13th and 15th, 2023*<br />\
+## Sub-modules i-iii*<br />
+i) Very brief introduction to Unix
+ii) What is a fastq/fasta file
+iii) Basic Amplicon Analysis Cocepts
+iv) Statistical Analysis
+v) Command line BLAST<br />
+vi) Phylogenomics<br />
+vi) Comparative genomics<br />
 
 All questions regarding this work can be directed to:  
 
