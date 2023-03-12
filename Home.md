@@ -8,8 +8,8 @@ Spring 2023, Professors Ramírez and Xu <br />
 ## Business for today *March 13th and 15th, 2023*<br />
 ## Sub-modules i-iii*<br />
 i) Very brief introduction to Unix<br />
-ii) What is a fastq/fasta file<br />
-iii) Basic Amplicon Analysis Cocepts<br />
+ii) Important file structure<br />
+iii) Basic Amplicon Analysis Concepts<br />
 iv) Statistical Analysis<br />
 v) Command line BLAST<br />
 vi) Phylogenomics<br />
@@ -23,12 +23,118 @@ Twitter: @zombiephylotype<br />
 https://orcid.org/0000-0001-8122-4898 <br />
 
 Brief intro: <br />
-Today we will learn how to perform command-line BLAST and generate phylogenomic trees. <br />
+Today I will provide you with your first introduction to 16S rRNA gene "amplicon" sequence analyses. <br />
 
 # Binder
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/binder/v2/gh/bassiousmaximus/bvcn-binder-gtotree/master?urlpath=lab)<br />
 Just click the launch/binder icon and enter a fully-functional UNIX working environment! -fyi: it may take a few mins to load (more things to load today than last class... When it does, scroll to the bottom and click on the $_Terminal icon to start a terminal window. This is your work environment, as before :)
+
+## 1. Very brief introduction to Unix
+
+
+<details>
+<summary> Welcome to Unix </summary>
+<br>
+Explore the contents of the BLAST directory. 
+<br><br>
+
+to enter the directory, type the following command.
+```{!, cache=TRUE}
+ls
+cd BLAST
+ls
+```
+
+In this directory you will see two other directories titled "Genome" and "Metagenome" and a single document containing a recA nucleic acid sequence. <br />
+
+To have a look at the recA.fasta file try this:
+
+```{!}
+less recA.fasta
+```
+
+# Takehome points: <br />
+i) Blast is easy to use in a command line format!<br />
+ii) Just make a db and execute the command. <br />
+iii) Today we only BLASTed a single gene but this can also be done with a library of genes. This is particularly useful when the query sequences are gene markers for known functions/metabolism (eg: methanogenesis, photosynthesis, antimicrobial resistance, etc.)! <br />
+iv) Your custom db can be anything you want.<br />
+v) Gold mine for very specific hypothesis generation and testing, as we'll further discuss briefly. <br />
+
+
+</pre>
+</details>
+
+## 2. Important file structures
+
+
+<details>
+<summary> The fastq/fasta file </summary>
+<br>
+Explore the contents of the BLAST directory. 
+<br><br>
+
+to enter the directory, type the following command.
+```{!, cache=TRUE}
+ls
+cd BLAST
+ls
+```
+
+In this directory you will see two other directories titled "Genome" and "Metagenome" and a single document containing a recA nucleic acid sequence. <br />
+
+To have a look at the recA.fasta file try this:
+
+```{!}
+less recA.fasta
+```
+
+# Takehome points: <br />
+i) Blast is easy to use in a command line format!<br />
+ii) Just make a db and execute the command. <br />
+iii) Today we only BLASTed a single gene but this can also be done with a library of genes. This is particularly useful when the query sequences are gene markers for known functions/metabolism (eg: methanogenesis, photosynthesis, antimicrobial resistance, etc.)! <br />
+iv) Your custom db can be anything you want.<br />
+v) Gold mine for very specific hypothesis generation and testing, as we'll further discuss briefly. <br />
+
+
+</pre>
+</details>
+
+## 3. Amplicon Analysis Concepts
+
+
+<details>
+<summary> Amplicon analysis file types </summary>
+<br>
+Explore the contents of the BLAST directory. 
+<br><br>
+
+to enter the directory, type the following command.
+```{!, cache=TRUE}
+ls
+cd BLAST
+ls
+```
+
+In this directory you will see two other directories titled "Genome" and "Metagenome" and a single document containing a recA nucleic acid sequence. <br />
+
+To have a look at the recA.fasta file try this:
+
+```{!}
+less recA.fasta
+```
+
+# Takehome points: <br />
+i) Blast is easy to use in a command line format!<br />
+ii) Just make a db and execute the command. <br />
+iii) Today we only BLASTed a single gene but this can also be done with a library of genes. This is particularly useful when the query sequences are gene markers for known functions/metabolism (eg: methanogenesis, photosynthesis, antimicrobial resistance, etc.)! <br />
+iv) Your custom db can be anything you want.<br />
+v) Gold mine for very specific hypothesis generation and testing, as we'll further discuss briefly. <br />
+
+
+</pre>
+</details>
+
 
 
 ## 4. BLAST: The most universal tool in bioinformatics
