@@ -36,22 +36,23 @@ Just click the launch/binder icon and enter a fully-functional UNIX working envi
 <details>
 <summary> Welcome to Unix </summary>
 <br>
-Explore the contents of the BLAST directory. 
+Unix environment basics
 <br><br>
 
-to enter the directory, type the following command.
+When starting a unix window in a computer, you get "dumped" into a folder (folders are also called "directories" in computer science) that is called your "home directory".
+You can think of your home directory as your "permanent address"; every time you enter the computer, this will be where you start. <br>
+Any file you want to find in a unix environment also has an "path" or "address". Let's explore:
+To print your "home directory" or starting address in the computer simply try the Print Working Directory (pwd)command as follows:
 ```{!, cache=TRUE}
-ls
-cd BLAST
-ls
+pwd
 ```
 
-In this directory you will see two other directories titled "Genome" and "Metagenome" and a single document containing a recA nucleic acid sequence. <br />
+Next we probably want to look at other contents of our home directory (starting folder) <br />
 
-To have a look at the recA.fasta file try this:
+To list our directory contents we type:
 
 ```{!}
-less recA.fasta
+ls
 ```
 
 # Takehome points: <br />
