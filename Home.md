@@ -6,14 +6,14 @@ Spring 2023, Professors Ramírez and Xu <br />
 Welcome to the **MICR3900 Bioinformatics Wikipage**!
 
 ## Business for today *March 13th and 15th, 2023*<br />
-## Sub-modules i and ii*<br />
-i) Very brief introduction to Unix<br />
-ii) Important file structures<br />
-iii) Basic Amplicon Analysis Concepts<br />
-iv) Statistical Analysis<br />
-v) Command line BLAST<br />
-vi) Phylogenomics<br />
-vi) Comparative genomics<br />
+## Sub-modules 1 and 2 below*<br />
+1) Very brief introduction to Unix<br />
+2) Important file structures<br />
+3) Basic Amplicon Analysis Concepts<br />
+4) Statistical Analysis<br />
+5) Command line BLAST<br />
+6) Phylogenomics<br />
+7) Comparative genomics<br />
 
 All questions regarding this work can be directed to:  
 
