@@ -23,12 +23,13 @@ Twitter: @zombiephylotype<br />
 https://orcid.org/0000-0001-8122-4898 <br />
 
 Brief intro: <br />
-Today I will provide you with your first introduction to 16S rRNA gene "amplicon" sequence analyses. <br />
+We will go over an introduction to 16S rRNA gene "amplicon" sequence analyses. <br />
 
 # Binder
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/binder/v2/gh/bassiousmaximus/bvcn-binder-gtotree/master?urlpath=lab)<br />
-Just click the launch/binder icon and enter a fully-functional UNIX working environment! -fyi: it may take a few mins to load. Briefly, this is a "remote environment" where you access time and computing resources on a real machine running unix that you access remotely through your browser binder window. This environment contains all the necessary program and files for this MIC3900 lab tutorial. Welcome to high performance computing at your fingertips :)
+To enter a fully-functional unix environment, just click on the launch binder icon below! -fyi: it may take a few mins to load. <br />
+Briefly, this is a "remote environment" where you access time and computing resources on a real machine running unix that you access through your browser binder window. This environment contains all the necessary program and files for this MIC3900 lab tutorial. Welcome to high performance computing at your fingertips 🦠🧬👨‍💻!
 
 ## 1. Very brief introduction to Unix
 
