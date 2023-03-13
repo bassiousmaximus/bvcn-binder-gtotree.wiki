@@ -6,7 +6,7 @@ Spring 2023, Professors Ramírez and Xu <br />
 Welcome to the **MICR3900 Bioinformatics Wikipage**!
 
 ## Business for today *March 13th and 15th, 2023*<br />
-## Sub-modules i-iii*<br />
+## Sub-modules i and ii*<br />
 i) Very brief introduction to Unix<br />
 ii) Important file structures<br />
 iii) Basic Amplicon Analysis Concepts<br />
@@ -181,14 +181,14 @@ iv) DIRECTORIES AND FILES CAN BE MADE OR DELETED AS YOU PLEASE. <br />
 
 
 <details>
-<summary> The fastq/fasta file </summary>
+<summary> The fastq/fasta file structure </summary>
 <br>
 After confirming our 16S rRNA gene amplicons they will be sequenced in an Illumina MiSeq machine: https://www.illumina.com/content/dam/illumina-marketing/documents/products/illumina_sequencing_introduction.pdf <br />
 
-The sequencing center will give us the data in files called fastq files.
+The sequencing center will give us the data in files called fastq files. <br />
+  <br />
 -What are fastq files? A standard file structure containing 3 key pieces of information over 4 line entrees: <br />
 <br />
-
 Field 1 begins with a '@' character and is followed by a sequence identifier and an optional description (like a [FASTA](https://en.wikipedia.org/wiki/FASTA_format) title line).<br />
 Field 2 is the raw sequence letters.<br />
 Field 3 begins with a '+' character and is optionally followed by the same sequence identifier (and any description) again.<br />
@@ -201,19 +201,57 @@ cd For3900Binder
 ls
 ```
 These files represent "paired-end" reads of DNA molecules (read bi-directionally). Most importantly, note the name of the sequence, the raw sequence letters, and the "quality scores". <br />
-
+Explore these files using head as follows for the forward file:<br />
+```{!, cache=TRUE}
+head forward_sub.fastq
+```
+And the reverse file:
+```{!, cache=TRUE}
+head reverse_sub.fastq
+```
 Don't forget to clear your screen with "clear" if needed.
+```{!, cache=TRUE}
+clear
+```
+- Note that in paired end sequencing, each physical DNA molecule is read from each end. Here, the quality score is use to keep or cull each sequence. If the forward read of a sequence is culled, the reverse, wether its high or low quality, is also culled. Ultimately, the pairs that remain are overlapped to generate contigs.<br />
 
-- Note that in paired end sequencing, each physical DNA molecule is read from each end. Here, the quality score is use to keep or cull each sequence. If the forward read of a sequence is culled, the reverse, wether its high or low quality, is also culled. Ultimately, the pairs that remain are overlapped to generate contigs.
+Contigs are then further scrutinized to generate "clouds" of similar sequences (usually 97% similarity) called operational taxonomic units (OTUs) or, using a state-of-the-art program called DADA2 exact amplicon sequence variants (ASVs) of each sequence, rather than groups of very similar sequences, can be identified. Both ASVs and OTUs are functional definitions of species present in the dataset, although an argument exists that this statement is most "real" for ASVs...
 
+This results in 3 classic analysis files: 1) a fasta file containing the ASV sequences, 2) a count table tabulating the number of times each sequence was observed in the dataset, and 3) a taxonomy table, containing the taxonomy assigned to each sequence. <br />
+Let's explore an example of each one of these file types:<br />
 
+Have a look at the first 50 lines of an ASV.fasta file:
+```{!, cache=TRUE}
+head -50 subsamp_ASVs.fa
+```
+Note that the fasta file format differs from that of the fastq file. <br />
+Here the name line begins with a carrot ">" and there are no more quality scores retained!<br />
+
+Next we will explore a count table with the a new command called less. Since less prints out more information than the standard head output, it is said that "less is more" lol. Try the following:<br />
+
+```{!, cache=TRUE}
+less -S subSamp_ASVs_counts.txt
+```
+Note that you can scroll through as many lines of the file as you please. The -S flag allows us to organize the data structure by column, where each column header is a sample, and each row headers is an ASV. The frequency of each ASVWhen you are satisfy, you must exit the less window by pressing the "q" key. I think of it as "q" = quit. <br />
+
+Finally, we can have a look at a taxonomy table with the following command:
+
+```{!, cache=TRUE}
+less -S subSamp_ASVs_taxonomy.txt
+```
+Here, each ASV (species) is given its closest taxonomy based on how closely the ASV sequence matches other 16S sequences with known provenance (from identified microbes). NOTE: You must again press "q" to exit this taxonomy window. 
+
+The information in these three files is all that will be needed to run an R program called **phyloSeq** where we will analyze these data to provide very fancy statistics (alpha and beta diversity, multivariate analysis, differential enrichments) and their visualization in a few weeks! <br />
 
 # Takehome points: <br />
-i) Blast is easy to use in a command line format!<br />
-ii) Just make a db and execute the command. <br />
-iii) Today we only BLASTed a single gene but this can also be done with a library of genes. This is particularly useful when the query sequences are gene markers for known functions/metabolism (eg: methanogenesis, photosynthesis, antimicrobial resistance, etc.)! <br />
-iv) Your custom db can be anything you want.<br />
-v) Gold mine for very specific hypothesis generation and testing, as we'll further discuss briefly. <br />
+i) fastq format differs from fasta format by the identifier before the sequence name ("@" vs. ">") and based on an additional line for read quality scores. <br />
+ii) High quality reads can undergo further analysis by being clustered into species equivalents (OUTs or ASVs). <br />
+iii) The sequence, frequency in the dataset, and taxonomy of ASVs is summarized in the ASV.fasta, count table, and taxonomy files. <br />
+iv) The three files are used as input to down stream statistical programs to generate ecological statistics and visualization of the dat summaries. <br />
+
+This will wrap up today! <br />
+
+Thanks 
 
 
 </pre>
