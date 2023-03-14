@@ -484,7 +484,7 @@ v) Gold mine for very specific hypothesis generation and testing, as we'll furth
 </pre>
 </details>
 
-## 6. Phylogenomics: Exploring evolutionary relationships of organisms
+## 5. Phylogenomics: Exploring evolutionary relationships of organisms
 
 
 <details>
