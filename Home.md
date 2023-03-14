@@ -258,7 +258,7 @@ Thanks
 </pre>
 </details>
 
-## 3. Amplicon Analysis Concepts
+## 3. Amplicon Analysis Concepts 🚧
 
 
 <details>
@@ -295,7 +295,7 @@ v) Gold mine for very specific hypothesis generation and testing, as we'll furth
 
 
 
-## 4. BLAST: The most universal tool in bioinformatics
+## 4. BLAST: The most universal tool in bioinformatics 🚧
 
 
 <details>
@@ -484,7 +484,7 @@ v) Gold mine for very specific hypothesis generation and testing, as we'll furth
 </pre>
 </details>
 
-## 5. Phylogenomics: Exploring evolutionary relationships of organisms
+## 5. Phylogenomics: Exploring evolutionary relationships of organisms 🚧
 
 
 <details>
